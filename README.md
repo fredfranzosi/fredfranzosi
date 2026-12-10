@@ -11,5 +11,9 @@ do cabeamento estruturado ao cluster Kubernetes.
 - Nuvem privada: ownCloud, virtualização (VMware/Hyper-V), containers (Docker/LXC)
 
 **Estudando agora**
-Kubernetes (CKA), DevSecOps (CKS), Terraform, Ansible — construindo um
-[operador de WAF para Kubernetes](https://github.com/fredfranzosi/SEU-REPO).
+Kubernetes (CKA), DevSecOps (CKS), Terraform, Ansible
+
+**Certificações:** IBM Applied DevOps Engineering · HashiCorp Packer
+**Formação:** Mestrado em Computational Logic (Unibz / TU Dresden)
+
+📫 ffranzosi@gmail.com · [LinkedIn](https://www.linkedin.com/in/fredericofranzosi)
