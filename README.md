@@ -1,16 +1,15 @@
-## Hi there 👋
+### Analista de Infraestrutura de Redes e Segurança da Informação
 
-<!--
-**fredfranzosi/fredfranzosi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+15+ anos operando infraestrutura crítica em órgãos públicos federais.
+Trabalho na fronteira entre **redes, segurança e automação** —
+do cabeamento estruturado ao cluster Kubernetes.
 
-Here are some ideas to get you started:
+**O que eu opero / já operei**
+- Firewalls: pfSense, OpenBSD/pf, ModSecurity (WAF), iptables
+- Redes: TCP/IP, DNS/DNSSEC (BIND), VPN (OpenVPN/IPsec), 802.1x, alta disponibilidade (Corosync/Pacemaker/HAProxy)
+- Automação: Puppet em 60+ VMs, BASH, Python
+- Nuvem privada: ownCloud, virtualização (VMware/Hyper-V), containers (Docker/LXC)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Estudando agora**
+Kubernetes (CKA), DevSecOps (CKS), Terraform, Ansible — construindo um
+[operador de WAF para Kubernetes](https://github.com/fredfranzosi/SEU-REPO).
